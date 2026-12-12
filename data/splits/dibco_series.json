@@ -1,0 +1,42 @@
+{
+ "dataset": "dibco_series",
+ "format_version": 1,
+ "seed": "rav-idp-v2",
+ "created": "2026-12-12",
+ "source": "DIBCO 2016 (H-DIBCO), DIBCO 2017, DIBCO 2018",
+ "unit": "<year>:<image stem>",
+ "group_unit": "competition year",
+ "method": "year-level split: 2016 (+2017) -> dev, 2018 -> test",
+ "counts": {
+  "dev": 10,
+  "test": 10
+ },
+ "notes": [
+  "DIBCO 2017 is not enumerated: the .7z archives are not extracted and no 7z reader is installed. Add it to dev after extraction (re-run freeze --datasets dibco_series --force).",
+  "DocEnTR weights model_8_2018_base.pt are assumed to hold out 2018 (trained on earlier years); verify against the DocEnTR paper before reporting DocEnTR on this test split."
+ ],
+ "dev": [
+  "2016:2",
+  "2016:1",
+  "2016:5",
+  "2016:6",
+  "2016:4",
+  "2016:8",
+  "2016:7",
+  "2016:10",
+  "2016:3",
+  "2016:9"
+ ],
+ "test": [
+  "2018:2",
+  "2018:4",
+  "2018:8",
+  "2018:10",
+  "2018:5",
+  "2018:1",
+  "2018:6",
+  "2018:3",
+  "2018:9",
+  "2018:7"
+ ]
+}

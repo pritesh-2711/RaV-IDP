@@ -1,0 +1,46 @@
+{
+ "dataset": "native_pdfs",
+ "format_version": 1,
+ "seed": "rav-idp-v2",
+ "created": "2026-12-12",
+ "source": "25 arXiv PDFs used in v1 Stage 3c (data/raw/native_pdfs)",
+ "unit": "arXiv id",
+ "group_unit": "PDF",
+ "method": "exact share by PDF: round(0.3 * n) lowest-hash PDFs -> dev",
+ "counts": {
+  "dev": 8,
+  "test": 17
+ },
+ "notes": [
+  "All 25 are ML papers; this set is expected to be replaced or extended for v2 (plan.md V1)."
+ ],
+ "dev": [
+  "2305.10403",
+  "2303.08774",
+  "2103.00020",
+  "1907.11692",
+  "1912.01412",
+  "2104.07857",
+  "1706.03762",
+  "1810.04805"
+ ],
+ "test": [
+  "2110.14168",
+  "2104.09864",
+  "2005.11401",
+  "2204.05149",
+  "2006.11239",
+  "1908.10084",
+  "2203.15556",
+  "2010.11929",
+  "2108.01072",
+  "2312.11805",
+  "2009.01325",
+  "2212.09720",
+  "2307.09288",
+  "2302.07116",
+  "2112.10752",
+  "2106.09685",
+  "2201.11903"
+ ]
+}
